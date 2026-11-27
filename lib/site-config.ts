@@ -33,6 +33,7 @@ export const navLinks = [
       { label: "E-İmza", href: "/e-imza" },
       { label: "KEP", href: "/kep" },
       { label: "Zaman Damgası", href: "/zaman-damgasi" },
+      { label: "Mali Mühür", href: "/mali-muhur" },
     ],
   },
   { label: "Hakkımızda", href: "/hakkimizda" },
@@ -48,6 +49,7 @@ export const footerLinks = [
       { label: "E-İmza", href: "/e-imza" },
       { label: "KEP", href: "/kep" },
       { label: "Zaman Damgası", href: "/zaman-damgasi" },
+      { label: "Mali Mühür", href: "/mali-muhur" },
     ],
   },
   {

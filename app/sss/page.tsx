@@ -18,6 +18,7 @@ const categories = [
   { key: "e-imza", label: "E-İmza" },
   { key: "kep", label: "KEP" },
   { key: "zaman-damgasi", label: "Zaman Damgası" },
+  { key: "mali-muhur", label: "Mali Mühür" },
   { key: "genel", label: "Genel" },
 ] as const
 

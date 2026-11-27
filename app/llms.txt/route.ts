@@ -35,6 +35,7 @@ export function GET() {
 ## Hizmet şekli
 - Sakarya: randevuyla ofisten aynı gün elden teslim ve kurulum.
 - Diğer iller: USB token kargo ile 1-3 iş gününde teslim; kurulum uzaktan (telefon/WhatsApp) yapılır. Şehir sayfası olan iller: ${cityList}.
+- Mali Mühür: kargo ile gönderilmez, sadece Sakarya Erenler'deki ofisten elden teslim edilir. Önceden telefon/WhatsApp ile bilgi verilirse token randevu öncesinde hazırlanır.
 - Yurt dışı: e-imza paketleri USD/EUR ile satılır, kargo hariç.
 
 ## Ürünler ve fiyatlar (KDV dahil)

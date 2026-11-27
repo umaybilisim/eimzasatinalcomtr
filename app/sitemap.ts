@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/e-imza",
     "/kep",
     "/zaman-damgasi",
+    "/mali-muhur",
     "/hakkimizda",
     "/sss",
     "/iletisim",

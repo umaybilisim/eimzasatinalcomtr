@@ -22,6 +22,7 @@ function getMessageForPath(pathname: string): string {
   }
   if (segments[0] === "kep") return "Merhaba, KEP adresi hakkında bilgi almak istiyorum."
   if (segments[0] === "zaman-damgasi") return "Merhaba, zaman damgası hakkında bilgi almak istiyorum."
+  if (segments[0] === "mali-muhur") return "Merhaba, mali mühür hakkında bilgi almak istiyorum."
   return siteConfig.whatsappMessage
 }
 

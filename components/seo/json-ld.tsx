@@ -80,6 +80,7 @@ export function organizationSchema() {
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "E-İmza (Nitelikli Elektronik Sertifika)", url: `${SITE}/e-imza/` } },
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "KEP (Kayıtlı Elektronik Posta)", url: `${SITE}/kep/` } },
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "Zaman Damgası", url: `${SITE}/zaman-damgasi/` } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mali Mühür", url: `${SITE}/mali-muhur/` } },
       ],
     },
     ...(sameAs.length ? { sameAs } : {}),

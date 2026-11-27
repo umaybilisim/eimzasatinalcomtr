@@ -1,4 +1,4 @@
-export type ProductSlug = "e-imza" | "kep" | "zaman-damgasi"
+export type ProductSlug = "e-imza" | "kep" | "zaman-damgasi" | "mali-muhur"
 
 export interface Package {
   id: string
@@ -219,6 +219,43 @@ export const products: Product[] = [
           "1 yıl geçerlilik",
           "En düşük birim maliyet",
           "Kurumsal API desteği",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "mali-muhur",
+    name: "Mali Mühür",
+    shortName: "Mali Mühür",
+    tagline: "Şirketinizin elektronik kaşesi — ofisimizden elden teslim",
+    description:
+      "Mali mühür, şirketlerin e-fatura, e-arşiv ve e-defter sistemlerinde kullandığı, Kamu SM (TÜBİTAK BİLGEM) tarafından verilen elektronik sertifikadır. Başvurunuzu sizin adınıza yapıyor, hazırladığımız token'ı Sakarya'daki ofisimizden kargo beklemeden elden teslim ediyoruz.",
+    icon: "stamp",
+    color: "amber",
+    useCases: [
+      "e-Fatura",
+      "e-Arşiv Fatura",
+      "e-Defter",
+      "e-İrsaliye",
+      "e-Serbest Meslek Makbuzu",
+      "Resmî elektronik yazışmalar",
+    ],
+    faqIds: ["mm-1", "mm-2", "mm-3", "mm-4", "mm-5"],
+    packages: [
+      {
+        id: "mm-3y",
+        name: "Mali Mühür (3 Yıl + Kart Okuyucu)",
+        duration: "3 Yıl",
+        price: "Teklif Alın",
+        priceNote: "WhatsApp veya Telefon",
+        highlighted: true,
+        features: [
+          "Kamu SM (TÜBİTAK) sertifikası",
+          "Kart okuyucu dahil",
+          "Başvuru sürecini biz yönetiriz",
+          "Aktivasyon tamamlanmış teslim",
+          "Ofiste elden teslim — kargo yok",
+          "Randevulu aynı gün teslim",
         ],
       },
     ],

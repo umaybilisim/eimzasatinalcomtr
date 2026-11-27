@@ -2,7 +2,7 @@ export interface FaqItem {
   id: string
   question: string
   answer: string
-  category: "e-imza" | "kep" | "zaman-damgasi" | "genel"
+  category: "e-imza" | "kep" | "zaman-damgasi" | "mali-muhur" | "genel"
 }
 
 export const faqData: FaqItem[] = [
@@ -99,6 +99,42 @@ export const faqData: FaqItem[] = [
     answer:
       "Evet. Zaman damgası hizmetimiz RFC 3161 standardına uygun API sunar. Yazılımınıza entegre ederek otomatik damgalama yapabilirsiniz. API dokümantasyonu ve örnek kodlar için bizimle iletişime geçin.",
     category: "zaman-damgasi",
+  },
+  // Mali Mühür
+  {
+    id: "mm-1",
+    question: "Mali mühür nedir, e-imzadan farkı ne?",
+    answer:
+      "Mali mühür, şirketinizin kaşesinin elektronik karşılığıdır ve e-fatura, e-arşiv fatura, e-defter gibi sistemlerde şirketi temsilen kullanılır. E-imza ise kişiye ait olup o kişinin kendi işlemlerinde (e-Devlet, sözleşme imzalama vb.) kullanılır. Mali mühür sertifikası sadece Kamu SM (TÜBİTAK BİLGEM) tarafından verilir.",
+    category: "mali-muhur",
+  },
+  {
+    id: "mm-2",
+    question: "Mali mühür başvurusunu siz mi yapıyorsunuz?",
+    answer:
+      "Evet. Şirket evraklarınızı (vergi levhası, yetkili bilgileri vb.) bize ilettiğinizde başvurunuzu Kamu SM sistemi üzerinden sizin adınıza biz tamamlıyoruz. Elimizdeki mali mühür token'larından birini bu başvuruya bağlayıp aktive ediyor, çalışır hâlde teslim ediyoruz.",
+    category: "mali-muhur",
+  },
+  {
+    id: "mm-3",
+    question: "Mali mühür kargoyla gönderiliyor mu?",
+    answer:
+      "Hayır. Mali mühürü kargo ile göndermiyoruz, sadece Sakarya Erenler'deki ofisimizden elden teslim ediyoruz. Gelmeden önce arayıp bilgilerinizi iletirseniz token'ınızı hazırlarız; ofise geldiğinizde trafik veya park derdi yaşamadan aktif token'ınızı teslim alırsınız.",
+    category: "mali-muhur",
+  },
+  {
+    id: "mm-4",
+    question: "Mali mühürü kimler alabilir?",
+    answer:
+      "Mali mühür başvurusunu şirketler (tüzel kişiler) yapabildiği gibi, e-fatura/e-arşiv sistemine geçen şahıs işletmesi ve esnaf (gerçek kişi mükellefler) de alabilir.",
+    category: "mali-muhur",
+  },
+  {
+    id: "mm-5",
+    question: "Mali mühür kaç yıl geçerlidir?",
+    answer:
+      "Mali mühür sertifikasının geçerlilik süresi 3 yıldır. Süre dolmadan önce yenileme başvurusu yapmanız gerekir; yenileme sürecini de aynı şekilde sizin adınıza takip edip ofisimizden elden teslim ederiz.",
+    category: "mali-muhur",
   },
   // Genel
   {

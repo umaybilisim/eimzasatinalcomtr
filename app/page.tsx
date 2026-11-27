@@ -37,7 +37,7 @@ export default function HomePage() {
               TÜBİTAK ve BTK onaylı dijital kimlik çözümleri
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {products.map((product) => (
               <Link
                 key={product.slug}
@@ -77,7 +77,7 @@ export default function HomePage() {
           </div>
           <PricingTable packages={eimza.packages} />
           <p className="mt-6 text-center text-sm text-muted-foreground">
-            KEP ve Zaman Damgası fiyatları için{" "}
+            KEP, Zaman Damgası ve Mali Mühür fiyatları için{" "}
             <Link href="/iletisim" className="text-primary hover:underline font-medium">
               teklif alın
             </Link>
