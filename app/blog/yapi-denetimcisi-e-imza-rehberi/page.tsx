@@ -321,6 +321,7 @@ export default function YapiDenetimciEImzaPage() {
       <CtaSection
         title="Yapı Denetim Şirketiniz İçin Toplu E-İmza Teklifi Alın"
         subtitle="3 ve üzeri e-imza başvurularında kurumsal indirim. Aynı gün aktivasyon seçeneği mevcuttur."
+        whatsappMessage="Merhaba, YDS sistemi için e-imza almak istiyorum."
       />
     </>
   )

@@ -111,7 +111,7 @@ export default function ZamanDamgasiPage() {
         </div>
       </section>
 
-      <CtaSection title="Zaman Damgası Paketinizi Seçin" subtitle="Kontör paketinizi belirleyin, hemen aktive edelim." />
+      <CtaSection title="Zaman Damgası Paketinizi Seçin" subtitle="Kontör paketinizi belirleyin, hemen aktive edelim." whatsappMessage="Merhaba, zaman damgası hakkında bilgi almak istiyorum." />
     </>
   )
 }

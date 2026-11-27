@@ -194,7 +194,7 @@ export default function EImzaYenilemePage() {
         </div>
       </article>
 
-      <CtaSection title="E-İmzanızı Yenileyin" subtitle="Kesintisiz hizmet için bugün başvurun." />
+      <CtaSection title="E-İmzanızı Yenileyin" subtitle="Kesintisiz hizmet için bugün başvurun." whatsappMessage="Merhaba, e-imza yenileme hakkında bilgi almak istiyorum." />
     </>
   )
 }

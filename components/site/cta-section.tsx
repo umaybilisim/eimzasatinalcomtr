@@ -6,11 +6,13 @@ import { siteConfig } from "@/lib/site-config"
 interface CtaSectionProps {
   title?: string
   subtitle?: string
+  whatsappMessage?: string
 }
 
 export function CtaSection({
   title = "Hemen Sipariş Verin",
   subtitle = "Sorularınız için bizi arayın veya WhatsApp'tan yazın. En uygun paketi birlikte belirleyelim.",
+  whatsappMessage = siteConfig.whatsappMessage,
 }: CtaSectionProps) {
   return (
     <section className="py-16 bg-gradient-to-br from-blue-600 to-blue-700 text-white">
@@ -35,7 +37,7 @@ export function CtaSection({
             asChild
           >
             <a
-              href={`https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`}
+              href={`https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`}
               target="_blank"
               rel="noopener noreferrer"
             >

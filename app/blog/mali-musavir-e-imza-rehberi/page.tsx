@@ -204,7 +204,7 @@ export default function MaliMusavirEImzaPage() {
         </div>
       </article>
 
-      <CtaSection title="Mali Müşavirler İçin Özel Teklif" subtitle="Toplu başvuru ve kurumsal paketler için bizi arayın." />
+      <CtaSection title="Mali Müşavirler İçin Özel Teklif" subtitle="Toplu başvuru ve kurumsal paketler için bizi arayın." whatsappMessage="Merhaba, mali müşavir e-imza paketi hakkında bilgi almak istiyorum." />
     </>
   )
 }

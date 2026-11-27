@@ -214,6 +214,7 @@ export default function SehirKepPage({ params }: { params: { sehir: string } }) 
       <CtaSection
         title={`${city.nameGenitive} KEP Adresinizi Bugün Alın`}
         subtitle="Resmî yazışmalarınızı ve ihbarlarınızı ispatlanabilir hale getirin."
+        whatsappMessage={`Merhaba, ${city.name} için KEP adresi almak istiyorum.`}
       />
     </>
   )

@@ -238,6 +238,7 @@ export default function SehirZamanDamgasiPage({ params }: { params: { sehir: str
       <CtaSection
         title={`${city.nameGenitive} Zaman Damgasını Bugün Kullanmaya Başlayın`}
         subtitle="TÜBİTAK onaylı, RFC 3161 uyumlu zaman damgası ile belgelerinizi güvence altına alın."
+        whatsappMessage={`Merhaba, ${city.name} için zaman damgası almak istiyorum.`}
       />
     </>
   )

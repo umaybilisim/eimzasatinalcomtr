@@ -264,6 +264,7 @@ export default function SehirEImzaPage({ params }: { params: { sehir: string } }
       <CtaSection
         title={`${city.nameGenitive} E-İmzanızı Bugün Alın`}
         subtitle={`${city.heroDesc} Hemen başvurun, hızlı teslimat ve aktivasyon desteği.`}
+        whatsappMessage={`Merhaba, ${city.name} için e-imza almak istiyorum.`}
       />
     </>
   )

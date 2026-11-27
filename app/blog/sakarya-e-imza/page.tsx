@@ -312,6 +312,7 @@ export default function SakaryaEImzaPage() {
       <CtaSection
         title="Sakarya'da E-İmzanızı Bugün Alın"
         subtitle="Randevu alın, merkezimize gelin — aynı gün kurulum yapıyoruz. Kargo tercih ederseniz 1 iş günü içinde adresinizde."
+        whatsappMessage="Merhaba, Sakarya'da e-imza almak istiyorum."
       />
     </>
   )

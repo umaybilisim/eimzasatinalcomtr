@@ -224,7 +224,7 @@ export default function EFaturaIcinEImzaPage() {
         </div>
       </article>
 
-      <CtaSection title="E-Faturaya Geçiş İçin E-İmzanızı Alın" subtitle="TÜBİTAK onaylı e-imza, hızlı aktivasyon. Son tarihi beklemeyin, bugün başvurun." />
+      <CtaSection title="E-Faturaya Geçiş İçin E-İmzanızı Alın" subtitle="TÜBİTAK onaylı e-imza, hızlı aktivasyon. Son tarihi beklemeyin, bugün başvurun." whatsappMessage="Merhaba, e-fatura için e-imza almak istiyorum." />
     </>
   )
 }

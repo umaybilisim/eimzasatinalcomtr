@@ -146,7 +146,7 @@ export default function Page() {
         </div>
       </article>
 
-      <CtaSection title="E-İmzanızı Hemen Alın" subtitle="TÜBİTAK onaylı e-imza, KDV dahil şeffaf fiyat, uzaktan kurulum desteği." />
+      <CtaSection title="E-İmzanızı Hemen Alın" subtitle="TÜBİTAK onaylı e-imza, KDV dahil şeffaf fiyat, uzaktan kurulum desteği." whatsappMessage="Merhaba, e-imza veya mali mühür hakkında bilgi almak istiyorum." />
     </>
   )
 }

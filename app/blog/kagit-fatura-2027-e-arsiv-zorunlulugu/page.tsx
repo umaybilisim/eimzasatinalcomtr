@@ -230,7 +230,7 @@ export default function KagitFatura2027Page() {
         </div>
       </article>
 
-      <CtaSection title="E-İmzanızı Bugün Alın, Yıl Sonu Yoğunluğunu Beklemeyin" subtitle="TÜBİTAK onaylı e-imza, hızlı aktivasyon ve ücretsiz kurulum desteği." />
+      <CtaSection title="E-İmzanızı Bugün Alın, Yıl Sonu Yoğunluğunu Beklemeyin" subtitle="TÜBİTAK onaylı e-imza, hızlı aktivasyon ve ücretsiz kurulum desteği." whatsappMessage="Merhaba, e-Arşiv fatura için e-imza almak istiyorum." />
     </>
   )
 }

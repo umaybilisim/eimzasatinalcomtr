@@ -183,7 +183,7 @@ export default function KepNedirPage() {
         </div>
       </article>
 
-      <CtaSection title="KEP Adresinizi Alın" subtitle="Resmî yazışmalarınızı ispatlanabilir hale getirin, hızlı aktivasyon." />
+      <CtaSection title="KEP Adresinizi Alın" subtitle="Resmî yazışmalarınızı ispatlanabilir hale getirin, hızlı aktivasyon." whatsappMessage="Merhaba, KEP adresi hakkında bilgi almak istiyorum." />
     </>
   )
 }

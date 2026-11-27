@@ -147,7 +147,7 @@ export default function KepPage() {
         </div>
       </section>
 
-      <CtaSection title="KEP Adresinizi Hemen Alın" subtitle="Yasal yükümlülüğünüzü yerine getirin. Aynı gün aktivasyon." />
+      <CtaSection title="KEP Adresinizi Hemen Alın" subtitle="Yasal yükümlülüğünüzü yerine getirin. Aynı gün aktivasyon." whatsappMessage="Merhaba, KEP adresi hakkında bilgi almak istiyorum." />
     </>
   )
 }

@@ -175,7 +175,7 @@ export default function ZamanDamgasiNedirPage() {
         </div>
       </article>
 
-      <CtaSection title="Zaman Damgası Paketinizi Seçin" subtitle="Kontörlerinizi hemen alın, bugün aktive edin." />
+      <CtaSection title="Zaman Damgası Paketinizi Seçin" subtitle="Kontörlerinizi hemen alın, bugün aktive edin." whatsappMessage="Merhaba, zaman damgası hakkında bilgi almak istiyorum." />
     </>
   )
 }

@@ -1,7 +1,34 @@
+"use client"
+
+import { usePathname } from "next/navigation"
 import { siteConfig } from "@/lib/site-config"
 
+const blogMessages: Record<string, string> = {
+  "e-fatura-icin-e-imza-gerekli-mi": "Merhaba, e-fatura için e-imza almak istiyorum.",
+  "e-imza-mobil-imza-mali-muhur-farki": "Merhaba, e-imza veya mali mühür hakkında bilgi almak istiyorum.",
+  "e-imza-yenileme": "Merhaba, e-imza yenileme hakkında bilgi almak istiyorum.",
+  "kagit-fatura-2027-e-arsiv-zorunlulugu": "Merhaba, e-Arşiv fatura için e-imza almak istiyorum.",
+  "kep-nedir-ne-ise-yarar": "Merhaba, KEP adresi hakkında bilgi almak istiyorum.",
+  "mali-musavir-e-imza-rehberi": "Merhaba, mali müşavir e-imza paketi hakkında bilgi almak istiyorum.",
+  "sakarya-e-imza": "Merhaba, Sakarya'da e-imza almak istiyorum.",
+  "yapi-denetimcisi-e-imza-rehberi": "Merhaba, YDS sistemi için e-imza almak istiyorum.",
+  "zaman-damgasi-nedir": "Merhaba, zaman damgası hakkında bilgi almak istiyorum.",
+}
+
+function getMessageForPath(pathname: string): string {
+  const segments = pathname.split("/").filter(Boolean)
+  if (segments[0] === "blog" && segments[1] && blogMessages[segments[1]]) {
+    return blogMessages[segments[1]]
+  }
+  if (segments[0] === "kep") return "Merhaba, KEP adresi hakkında bilgi almak istiyorum."
+  if (segments[0] === "zaman-damgasi") return "Merhaba, zaman damgası hakkında bilgi almak istiyorum."
+  return siteConfig.whatsappMessage
+}
+
 export function WhatsappFloat() {
-  const url = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`
+  const pathname = usePathname()
+  const message = getMessageForPath(pathname || "")
+  const url = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(message)}`
 
   return (
     <a
