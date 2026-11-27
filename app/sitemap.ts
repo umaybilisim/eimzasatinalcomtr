@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/sakarya-e-imza",
     "/blog/e-imza-mobil-imza-mali-muhur-farki",
     "/blog/kagit-fatura-2027-e-arsiv-zorunlulugu",
+    "/blog/mali-muhur-nedir",
     "/yazar/aycan-firtin",
     "/kvkk",
     "/gizlilik",

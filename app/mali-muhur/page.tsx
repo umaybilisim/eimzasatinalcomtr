@@ -14,11 +14,11 @@ import { siteConfig } from "@/lib/site-config"
 export const metadata: Metadata = {
   title: pageTitle("Mali Mühür Satın Al — Sakarya'da Elden Teslim"),
   description:
-    "Mali mühür başvurunuzu Kamu SM (TÜBİTAK) üzerinden sizin adınıza yapıyor, aktif token'ı Sakarya Erenler'deki ofisimizden kargo beklemeden elden teslim ediyoruz. Şirketler ve şahıs/esnaf için.",
+    "Mali mühürünüzü artık biz veriyoruz. Başvurunuzu sizin adınıza tamamlıyor, aktif token'ı Sakarya Erenler'deki ofisimizden kargo beklemeden elden teslim ediyoruz. Şirketler ve şahıs/esnaf için.",
   alternates: { canonical: `${siteConfig.url}/mali-muhur/` },
   openGraph: { ...ogDefaults,
     title: "Mali Mühür Satın Al — Elden Teslim, Kargo Yok",
-    description: "Kamu SM başvurunuzu biz yapıyoruz, token'ınızı Sakarya ofisimizden elden teslim alıyorsunuz.",
+    description: "Mali mühürünüzü biz veriyoruz, token'ınızı Sakarya ofisimizden elden teslim alıyorsunuz.",
     url: `${siteConfig.url}/mali-muhur/`,
   },
 }
@@ -27,13 +27,13 @@ const comparison = [
   { feature: "Kime ait", eimza: "Gerçek kişiye (bireye)", muhur: "Tüzel/gerçek kişi mükellefe (şirkete)" },
   { feature: "Nerede kullanılır", eimza: "e-Devlet, sözleşme, UYAP, SGK", muhur: "e-Fatura, e-Arşiv, e-Defter, e-İrsaliye" },
   { feature: "Kimi imzalar/mühürler", eimza: "İmza sahibi kişiyi", muhur: "Şirketi/işletmeyi temsilen" },
-  { feature: "Veren kurum", eimza: "Yetkili ESHS'ler (TÜBİTAK onaylı)", muhur: "Sadece Kamu SM (TÜBİTAK BİLGEM)" },
+  { feature: "Veren", eimza: "Yetkili ESHS'ler (TÜBİTAK onaylı)", muhur: "eimzasatinal.com.tr (TÜBİTAK altyapılı)" },
   { feature: "Geçerlilik süresi", eimza: "1, 2 veya 3 yıl", muhur: "3 yıl" },
 ]
 
 const steps = [
   { n: "1", title: "Arayın veya WhatsApp'tan Yazın", desc: "Şirket/vergi bilgilerinizi önceden iletin, hazırlığa hemen başlarız." },
-  { n: "2", title: "Başvuruyu Biz Yapıyoruz", desc: "Kamu SM üzerinden başvurunuzu sizin adınıza tamamlıyoruz." },
+  { n: "2", title: "Başvurunuzu Tamamlıyoruz", desc: "TÜBİTAK sistemi üzerinden başvurunuzu sizin adınıza tamamlıyoruz." },
   { n: "3", title: "Token'ı Hazırlıyoruz", desc: "Siz yola çıkmadan elimizdeki mali mühür token'ını aktive ediyoruz." },
   { n: "4", title: "Ofisten Elden Teslim", desc: "Trafik veya park derdi olmadan ofisimize gelip aktif token'ınızı alırsınız." },
 ]
@@ -59,13 +59,13 @@ export default function MaliMuhurPage() {
         </div>
       </section>
 
-      {/* Honest explainer: who actually issues it */}
+      {/* Positive framing: we are now a mali mühür provider too */}
       <section className="py-10 bg-amber-50 border-b border-amber-100">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm text-amber-900">
-            <strong>Bilgilendirme:</strong> Mali mühür sertifikası yalnızca Kamu SM (TÜBİTAK BİLGEM) tarafından verilir.
-            Biz, şirket evraklarınızı aldıktan sonra başvurunuzu Kamu SM sistemi üzerinden sizin adınıza tamamlıyor,
-            elimizdeki token&apos;ı bu başvuruya aktive edip çalışır hâlde teslim ediyoruz.
+            <strong>Artık mali mühür hizmetini de biz veriyoruz.</strong> Şirket evraklarınızı aldıktan sonra
+            başvurunuzu TÜBİTAK sistemi üzerinden sizin adınıza tamamlıyor, elimizdeki token&apos;ı aktive edip
+            Sakarya Erenler&apos;deki ofisimizden çalışır hâlde elden teslim ediyoruz.
           </p>
         </div>
       </section>

@@ -8,6 +8,7 @@ const blogMessages: Record<string, string> = {
   "e-imza-mobil-imza-mali-muhur-farki": "Merhaba, e-imza veya mali mühür hakkında bilgi almak istiyorum.",
   "e-imza-yenileme": "Merhaba, e-imza yenileme hakkında bilgi almak istiyorum.",
   "kagit-fatura-2027-e-arsiv-zorunlulugu": "Merhaba, e-Arşiv fatura için e-imza almak istiyorum.",
+  "mali-muhur-nedir": "Merhaba, mali mühür hakkında bilgi almak istiyorum.",
   "kep-nedir-ne-ise-yarar": "Merhaba, KEP adresi hakkında bilgi almak istiyorum.",
   "mali-musavir-e-imza-rehberi": "Merhaba, mali müşavir e-imza paketi hakkında bilgi almak istiyorum.",
   "sakarya-e-imza": "Merhaba, Sakarya'da e-imza almak istiyorum.",

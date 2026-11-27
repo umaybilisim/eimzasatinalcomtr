@@ -229,7 +229,7 @@ export const products: Product[] = [
     shortName: "Mali Mühür",
     tagline: "Şirketinizin elektronik kaşesi — ofisimizden elden teslim",
     description:
-      "Mali mühür, şirketlerin e-fatura, e-arşiv ve e-defter sistemlerinde kullandığı, Kamu SM (TÜBİTAK BİLGEM) tarafından verilen elektronik sertifikadır. Başvurunuzu sizin adınıza yapıyor, hazırladığımız token'ı Sakarya'daki ofisimizden kargo beklemeden elden teslim ediyoruz.",
+      "Mali mühür, şirketlerin e-fatura, e-arşiv ve e-defter sistemlerinde kullandığı şirket kaşesinin elektronik karşılığıdır. Artık mali mühür hizmetini de biz veriyoruz: başvurunuzu TÜBİTAK sistemi üzerinden tamamlıyor, hazırladığımız token'ı Sakarya'daki ofisimizden kargo beklemeden elden teslim ediyoruz.",
     icon: "stamp",
     color: "amber",
     useCases: [
@@ -250,7 +250,7 @@ export const products: Product[] = [
         priceNote: "WhatsApp veya Telefon",
         highlighted: true,
         features: [
-          "Kamu SM (TÜBİTAK) sertifikası",
+          "TÜBİTAK altyapılı mali mühür sertifikası",
           "Kart okuyucu dahil",
           "Başvuru sürecini biz yönetiriz",
           "Aktivasyon tamamlanmış teslim",

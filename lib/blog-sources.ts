@@ -38,4 +38,5 @@ export const blogSources: Record<string, Source[]> = {
   "e-fatura-icin-e-imza-gerekli-mi": [S.gibEbelge, S.gib, S.k5070, S.btkEshs],
   "e-imza-mobil-imza-mali-muhur-farki": [S.btkEimzaSss, S.k5070, S.btkEshs, S.gibEbelge, S.uyap, S.ekap, S.edevlet],
   "kagit-fatura-2027-e-arsiv-zorunlulugu": [S.vuk589, S.gibEbelge, S.ivdGib, S.gib],
+  "mali-muhur-nedir": [S.gibEbelge, S.gib, S.k5070],
 }

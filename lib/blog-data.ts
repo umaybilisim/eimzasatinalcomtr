@@ -9,6 +9,14 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "mali-muhur-nedir",
+    title: "Mali Mühür Nedir, Nasıl Alınır? 2026 Rehberi",
+    excerpt: "Mali mühür nedir, e-imzadan farkı ne, kimler almalı? Artık mali mühür hizmetini de biz veriyoruz — başvurunuzu tamamlıyor, Sakarya ofisimizden elden teslim ediyoruz.",
+    date: "2026-11-27",
+    readTime: "8 dk",
+    category: "Mali Mühür",
+  },
+  {
     slug: "kagit-fatura-2027-e-arsiv-zorunlulugu",
     title: "1 Ocak 2027: Kağıt Fatura Dönemi Bitiyor — Basit Usul ve İşletme Hesabı Mükellefleri İçin Rehber",
     excerpt: "Basit usul ve işletme hesabı mükellefleri için kağıt fatura istisnası 1 Ocak 2027'de bitiyor. E-Arşiv zorunluluğu kimleri kapsıyor, e-imza gerçekten şart mı? 2026 güncel rehber.",

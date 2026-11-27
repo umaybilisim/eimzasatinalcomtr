@@ -105,14 +105,14 @@ export const faqData: FaqItem[] = [
     id: "mm-1",
     question: "Mali mühür nedir, e-imzadan farkı ne?",
     answer:
-      "Mali mühür, şirketinizin kaşesinin elektronik karşılığıdır ve e-fatura, e-arşiv fatura, e-defter gibi sistemlerde şirketi temsilen kullanılır. E-imza ise kişiye ait olup o kişinin kendi işlemlerinde (e-Devlet, sözleşme imzalama vb.) kullanılır. Mali mühür sertifikası sadece Kamu SM (TÜBİTAK BİLGEM) tarafından verilir.",
+      "Mali mühür, şirketinizin kaşesinin elektronik karşılığıdır ve e-fatura, e-arşiv fatura, e-defter gibi sistemlerde şirketi temsilen kullanılır. E-imza ise kişiye ait olup o kişinin kendi işlemlerinde (e-Devlet, sözleşme imzalama vb.) kullanılır. Artık mali mühür hizmetini de eimzasatinal.com.tr olarak biz veriyoruz.",
     category: "mali-muhur",
   },
   {
     id: "mm-2",
     question: "Mali mühür başvurusunu siz mi yapıyorsunuz?",
     answer:
-      "Evet. Şirket evraklarınızı (vergi levhası, yetkili bilgileri vb.) bize ilettiğinizde başvurunuzu Kamu SM sistemi üzerinden sizin adınıza biz tamamlıyoruz. Elimizdeki mali mühür token'larından birini bu başvuruya bağlayıp aktive ediyor, çalışır hâlde teslim ediyoruz.",
+      "Evet, artık mali mühür hizmetini de biz veriyoruz. Şirket evraklarınızı (vergi levhası, yetkili bilgileri vb.) bize ilettiğinizde başvurunuzu TÜBİTAK sistemi üzerinden sizin adınıza tamamlıyoruz. Elimizdeki mali mühür token'larından birini bu başvuruya bağlayıp aktive ediyor, çalışır hâlde teslim ediyoruz.",
     category: "mali-muhur",
   },
   {
